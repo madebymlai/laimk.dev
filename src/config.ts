@@ -29,7 +29,6 @@ export const siteConfig = {
       link: "https://github.com/madebymlai/aegis",
       skills: [
         "Python",
-        "Domain-Driven Design",
         "Hexagonal Architecture",
         "Reproducible Pipelines",
         "Financial Data Engineering",
