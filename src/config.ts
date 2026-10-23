@@ -25,7 +25,7 @@ export const siteConfig = {
     {
       name: "Helix Trader",
       description:
-        "A systematic trading system in Rust built on NautilusTrader. It fills a market data catalog from the venues, backtests strategies on it with realistic costs and funding, and runs the same strategy code live. Venues: Interactive Brokers and OKX, with an IC Markets adapter on cTrader's Open API in progress.",
+        "A systematic trading system in Rust built on NautilusTrader. It fills a market data catalog from the venues, backtests strategies on it with realistic costs and funding, and runs the same strategy code live. Strategy ideas are judged on pre-registered, held-out data, and every broker and exchange integration is proven against mock servers and real demo accounts before it trades.",
       link: "https://github.com/madebymlai/helix-trader",
       skills: [
         "Rust",
