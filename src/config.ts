@@ -33,9 +33,9 @@ export const siteConfig = {
       title: "Software Engineer",
       dateRange: "May 2026 - Present",
       bullets: [
-        "Develop and maintain the applications running in supermarket environments: point-of-sale, back-office, and store management systems used daily across retail chains.",
-        "Work on production systems where downtime means checkout lines stop, so reliability and backwards compatibility matter more than novelty.",
-        "Building computer vision in PyTorch that recognises groceries at the checkout and flags suspicious behaviour, a long-term project with a major Italian grocery chain.",
+        "Develop and maintain supermarket software (self-checkout, POS, store access, back-office) in Java, Spring Boot, Flutter, and React, keeping backwards compatibility with legacy terminals.",
+        "Design and build real-time computer vision pipelines in Python, PyTorch, and FastAPI (RTSP video capture, grocery recognition, and POS-correlated loss prevention) for a major Italian grocery chain.",
+        "Build hardware and store integrations across serial scales, gate controllers, and central sync services with PostgreSQL, SQLite, and WebSockets where downtime halts checkouts.",
       ],
     },
     {
@@ -43,8 +43,8 @@ export const siteConfig = {
       title: "Freelance Software Engineer",
       dateRange: "Aug 2023 - Apr 2026",
       bullets: [
-        "Delivered projects for clients across Italy, from greenfield builds to maintaining and extending existing codebases.",
-        "Built full-stack accounting platforms and integrated data-driven systems.",
+        "Designed and delivered full-stack web and mobile platforms for Italian clients, including financial accounting software and multi-module backend systems in Java, Spring Boot, React, Flutter, PostgreSQL, and Docker.",
+        "Built external service integrations and automation pipelines, including healthcare billing webservices (Sistema Tessera Sanitaria), real-time UDP mobile clients, and scheduled web data ingestion.",
       ],
     },
   ],
