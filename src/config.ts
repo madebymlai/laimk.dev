@@ -23,16 +23,16 @@ export const siteConfig = {
   ],
   projects: [
     {
-      name: "Helix Trader",
+      name: "Barents",
       description:
-        "A systematic trading system in Rust built on NautilusTrader. It fills a market data catalog from the venues, backtests strategies on it with realistic costs and funding, and runs the same strategy code live. Strategy ideas are judged on pre-registered, held-out data, and every broker and exchange integration is proven against mock servers and real demo accounts before it trades.",
-      link: "https://github.com/madebymlai/helix-trader",
+        "A pure-Rust systematic trading system built on NautilusTrader. Data collection, walk-forward model training, out-of-sample backtesting, and live execution run from one strategy implementation and config. Custom broker and market data adapters are verified against mock servers and paper accounts before trading live.",
+      link: "https://github.com/madebymlai/barents",
       skills: [
         "Rust",
         "NautilusTrader",
-        "Market Data Engineering",
-        "Exchange & Broker APIs",
         "Systematic Trading",
+        "Market Data Engineering",
+        "Broker & Exchange APIs",
       ],
     },
   ],
