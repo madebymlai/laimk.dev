@@ -29,7 +29,7 @@ export const siteConfig = {
   experience: [
     {
       company:
-        "Studio RS S.r.l. \u00b7 Retail & grocery software \u00b7 Pisa, Italy (Hybrid)",
+        "Studio RS S.r.l. | Retail & grocery software | Pisa, Italy (Hybrid)",
       title: "Software Engineer",
       dateRange: "May 2026 - Present",
       bullets: [
@@ -39,7 +39,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Independent \u00b7 Remote",
+      company: "Independent | Remote",
       title: "Freelance Software Engineer",
       dateRange: "Aug 2023 - Apr 2026",
       bullets: [
