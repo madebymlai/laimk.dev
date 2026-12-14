@@ -17,13 +17,7 @@ export const siteConfig = {
       description:
         "A pure-Rust systematic trading system built on NautilusTrader. Data collection, walk-forward model training, out-of-sample backtesting, and live execution run from one strategy implementation and config. Custom broker and market data adapters are verified against mock servers and paper accounts before trading live.",
       link: "https://github.com/madebymlai/barents",
-      skills: [
-        "Rust",
-        "NautilusTrader",
-        "Systematic Trading",
-        "Market Data Engineering",
-        "Broker & Exchange APIs",
-      ],
+      skills: ["Rust", "Tokio", "Parquet", "Protobuf", "LightGBM", "Redis"],
     },
   ],
   experience: [
