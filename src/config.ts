@@ -10,17 +10,7 @@ export const siteConfig = {
   },
   aboutMe:
     "I work on systems that have to keep running. Most of what I build ends up in production and stays there: APIs, integrations, backend architecture, and the frontend that makes it usable.\n\nI care about code that's right rather than clever.\n\nOpen to full-time positions and freelance work.",
-  skills: [
-    "Java",
-    "Spring Boot",
-    "Python",
-    "PyTorch",
-    "SQL",
-    "REST APIs",
-    "Git",
-    "Docker",
-    "React",
-  ],
+  skills: [],
   projects: [
     {
       name: "Barents",
@@ -38,7 +28,8 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company: "Studio RS S.r.l. \u00b7 Retail & grocery software \u00b7 Pisa, Italy",
+      company:
+        "Studio RS S.r.l. \u00b7 Retail & grocery software \u00b7 Pisa, Italy (Hybrid)",
       title: "Software Engineer",
       dateRange: "May 2026 - Present",
       bullets: [
