@@ -9,7 +9,7 @@ export const siteConfig = {
     github: "https://github.com/madebymlai",
   },
   aboutMe:
-    "I work on systems that have to keep running. Most of what I build ends up in production and stays there: APIs, integrations, backend architecture, and the frontend that makes it usable.\n\nI care about code that's right rather than clever.\n\nOpen to full-time positions and freelance work.",
+    "Software engineer with 3+ years shipping production software end to end, from backend architecture and external integrations to user-facing applications.\n\nI work best on systems where reliability isn't optional and enjoy taking ownership from design through live operations.\n\nOpen to full-time roles and freelance work.",
   skills: [],
   projects: [
     {
