@@ -22,9 +22,9 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company:
-        "Studio RS S.r.l. | Retail & grocery software | Pisa, Italy (Hybrid)",
+      company: "Studio RS S.r.l., Retail & grocery software",
       title: "Software Engineer",
+      location: "Pisa, Italy (Hybrid)",
       dateRange: "May 2026 - Present",
       bullets: [
         "Develop and maintain supermarket software (self-checkout, POS, store access, back-office) in Java, Spring Boot, Flutter, and React, keeping backwards compatibility with legacy terminals.",
@@ -33,8 +33,9 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Independent | Remote",
+      company: "Independent",
       title: "Freelance Software Engineer",
+      location: "Remote",
       dateRange: "Aug 2023 - Apr 2026",
       bullets: [
         "Designed and delivered full-stack web and mobile platforms for Italian clients, including financial accounting software and multi-module backend systems in Java, Spring Boot, React, Flutter, PostgreSQL, and Docker.",

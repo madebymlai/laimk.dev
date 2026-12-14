@@ -47,9 +47,10 @@ const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
                           {exp.company}
                         </p>
                       </div>
-                      <span class="text-xs sm:text-sm text-gray-500 mt-2 sm:mt-1 shrink-0 whitespace-nowrap">
-                        {exp.dateRange}
-                      </span>
+                      <div class="text-xs sm:text-sm text-gray-500 mt-2 sm:mt-1 sm:text-right shrink-0 whitespace-nowrap">
+                        <div>{exp.dateRange}</div>
+                        {exp.location && <div>{exp.location}</div>}
+                      </div>
                     </div>
 
                     <ul class="space-y-2">
