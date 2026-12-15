@@ -1,43 +1,47 @@
-# laimk.dev
+<!-- markdownlint-disable-next-line MD041 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg">
+    <img src="docs/assets/banner-dark.svg" alt="laimk.dev" width="520">
+  </picture>
+</p>
 
-Personal site and portfolio, built with [Astro](https://astro.build) and Tailwind CSS.
-Deployed to GitHub Pages at <https://laimk.dev>.
+## Introduction
+
+Source repository for [laimk.dev](https://laimk.dev), a static personal site and portfolio built with [Astro](https://astro.build) and Tailwind CSS and deployed to GitHub Pages.
 
 ## Editing content
 
-Almost everything lives in one file: **`src/config.ts`**.
+All site copy and structured data live in [`src/config.ts`](src/config.ts):
 
 | Field | What it controls |
-| --- | --- |
-| `name`, `title` | Hero heading and the browser tab title |
+| :--- | :--- |
+| `name`, `title` | Hero heading and browser tab title |
 | `description` | `<meta name="description">` |
-| `accentColor` | Link/highlight color used throughout |
-| `social` | Footer + header links (email, GitHub, LinkedIn, X) |
+| `accentColor` | Primary link and highlight color across the site |
+| `social` | Header and footer links (email, GitHub, LinkedIn, X) |
 | `aboutMe` | About section prose |
 | `skills` | Skill pills |
-| `projects[]` | Project cards — `name`, `description`, `link`, `skills[]` |
-| `experience[]` | Work history — `company`, `title`, `dateRange`, `bullets[]` |
-| `education[]` | Schooling — `school`, `degree`, `dateRange`, `achievements[]` |
+| `projects[]` | Project cards (`name`, `description`, `link`, `skills[]`) |
+| `experience[]` | Work history (`company`, `title`, `dateRange`, `bullets[]`) |
+| `education[]` | Schooling (`school`, `degree`, `dateRange`, `achievements[]`) |
 
-Any section left as an empty array (`[]`) hides itself entirely, so you can ship
-with just the parts you have.
+Any list field left empty (`[]`) hides its section automatically.
 
 ## Local development
 
-```bash
+```sh
 npm install
 npm run dev      # http://localhost:4321
-npm run build    # static output into dist/
-npm run preview  # serve the built output
+npm run build    # static output in dist/
+npm run preview  # serve the built output locally
 ```
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds with
-Astro and publishes to GitHub Pages. The custom domain is set by
-`public/CNAME`, which Astro copies into the build output.
+Pushing to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the static site with Astro and publishes it to GitHub Pages. The custom domain is configured in [`public/CNAME`](public/CNAME).
 
-## Credits
+## License
 
-Based on [RyanFitzgerald/devportfolio](https://github.com/RyanFitzgerald/devportfolio) (MIT).
-See `LICENSE.md`.
+Based on [RyanFitzgerald/devportfolio](https://github.com/RyanFitzgerald/devportfolio) and released under the [MIT License](LICENSE.md).
